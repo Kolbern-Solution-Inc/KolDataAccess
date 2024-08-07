@@ -1,0 +1,66 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System;
+using System.ComponentModel;
+
+namespace KolbernMLA.KolDataAccess.SystemData
+{
+
+        public class FaxType : INotifyPropertyChanged
+        {
+            private string _id;
+            private string _code;
+            private string _name;
+            private string _deleteIndexer;
+
+            public event PropertyChangedEventHandler PropertyChanged;
+
+            public string ID
+            {
+                get { return _id; }
+                set
+                {
+                    _id = value;
+                    OnPropertyChanged(nameof(ID));
+                }
+            }
+
+            public string Code
+            {
+                get { return _code; }
+                set
+                {
+                    _code = value;
+                    OnPropertyChanged(nameof(Code));
+                }
+            }
+
+            public string Name
+            {
+                get { return _name; }
+                set
+                {
+                    _name = value;
+                    OnPropertyChanged(nameof(Name));
+                }
+            }
+
+            public string DeleteIndexer
+            {
+                get { return _deleteIndexer; }
+                set
+                {
+                    _deleteIndexer = value;
+                    OnPropertyChanged(nameof(DeleteIndexer));
+                }
+            }
+
+            protected virtual void OnPropertyChanged(string propertyName)
+            {
+                PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(propertyName));
+            }
+        }
+    }
