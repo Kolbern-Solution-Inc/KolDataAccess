@@ -14,24 +14,24 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
         public class SiteHierarchy : INotifyPropertyChanged
         {
             private string _id;
-            private string _code;
+            private string? _code;
             private string _name;
-            private string _identifierID;
-            private string _identifierName;
-            private string _iconCode;
-            private string _parentID;
-            private string _rootID;
-            private int _branchNo;
-            private int _positionNo;
-            private string _foreignID;
-            private string _foreignCode;
-            private string _foreignName;
-            private string _selfID;
-            private string _field3;
-            private string _field4;
-            private string _idField;
-            private string _objectTypeID;
-            private string _description;
+            private string? _identifierID;
+            private string? _identifierName;
+            private string? _iconCode;
+            private string? _parentID;
+            private string? _rootID;
+            private int? _branchNo;
+            private int? _positionNo;
+            private string? _foreignID;
+            private string? _foreignCode;
+            private string? _foreignName;
+            private string? _selfID;
+            private string? _field3;
+            private string? _field4;
+            private string? _idField;
+            private string? _objectTypeID;
+            private string? _description;
             private string _deleteIndexer;
 
             public event PropertyChangedEventHandler PropertyChanged;
@@ -54,7 +54,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
                 }
             }
 
-            public string Code
+            public string? Code
             {
                 get => _code;
                 set
@@ -80,7 +80,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
                 }
             }
 
-            public string IdentifierID
+            public string? IdentifierID
             {
                 get => _identifierID;
                 set
@@ -93,7 +93,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
                 }
             }
 
-            public string IdentifierName
+            public string? IdentifierName
             {
                 get => _identifierName;
                 set
@@ -106,7 +106,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
                 }
             }
 
-            public string IconCode
+            public string? IconCode
             {
                 get => _iconCode;
                 set
@@ -119,7 +119,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
                 }
             }
 
-            public string ParentID
+            public string? ParentID
             {
                 get => _parentID;
                 set
@@ -132,7 +132,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
                 }
             }
 
-            public string RootID
+            public string? RootID
             {
                 get => _rootID;
                 set
@@ -145,7 +145,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
                 }
             }
 
-            public int BranchNo
+            public int? BranchNo
             {
                 get => _branchNo;
                 set
@@ -158,7 +158,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
                 }
             }
 
-            public int PositionNo
+            public int? PositionNo
             {
                 get => _positionNo;
                 set
@@ -171,7 +171,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
                 }
             }
 
-            public string ForeignID
+            public string? ForeignID
             {
                 get => _foreignID;
                 set
@@ -184,7 +184,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
                 }
             }
 
-            public string ForeignCode
+            public string? ForeignCode
             {
                 get => _foreignCode;
                 set
@@ -197,7 +197,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
                 }
             }
 
-            public string ForeignName
+            public string? ForeignName
             {
                 get => _foreignName;
                 set
@@ -210,7 +210,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
                 }
             }
 
-            public string SelfID
+            public string? SelfID
             {
                 get => _selfID;
                 set
@@ -223,7 +223,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
                 }
             }
 
-            public string Field3
+            public string? Field3
             {
                 get => _field3;
                 set
@@ -236,7 +236,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
                 }
             }
 
-            public string Field4
+            public string? Field4
             {
                 get => _field4;
                 set
@@ -249,7 +249,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
                 }
             }
 
-            public string IDField
+            public string? IDField
             {
                 get => _idField;
                 set
@@ -262,7 +262,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
                 }
             }
 
-            public string ObjectTypeID
+            public string? ObjectTypeID
             {
                 get => _objectTypeID;
                 set
@@ -275,7 +275,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
                 }
             }
 
-            public string Description
+            public string? Description
             {
                 get => _description;
                 set
