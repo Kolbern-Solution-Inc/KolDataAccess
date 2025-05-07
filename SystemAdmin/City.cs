@@ -10,19 +10,19 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
     public class City : INotifyPropertyChanged
     {
         private string id;
-        private string code;
+        private string? code;
         private string name;
-        private string phoneCode;
-        private string provinceID;
-        private string provinceCode;
-        private string provinceName;
-        private string countryID;
-        private string countryCode;
-        private string countryName;
-        private string latitude;
-        private string longitude;
-        private string timezone;
-        private string description;
+        private string? phoneCode;
+        private string? provinceID;
+        private string? provinceCode;
+        private string? provinceName;
+        private string? countryID;
+        private string? countryCode;
+        private string? countryName;
+        private string? latitude;
+        private string? longitude;
+        private string? timezone;
+        private string? description;
         private string deleteIndexer;
 
         public event PropertyChangedEventHandler PropertyChanged;
@@ -40,7 +40,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
             }
         }
 
-        public string Code
+        public string? Code
         {
             get { return code; }
             set
@@ -66,7 +66,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
             }
         }
 
-        public string PhoneCode
+        public string? PhoneCode
         {
             get { return phoneCode; }
             set
@@ -79,7 +79,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
             }
         }
 
-        public string ProvinceID
+        public string? ProvinceID
         {
             get { return provinceID; }
             set
@@ -92,7 +92,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
             }
         }
 
-        public string ProvinceCode
+        public string? ProvinceCode
         {
             get { return provinceCode; }
             set
@@ -105,7 +105,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
             }
         }
 
-        public string ProvinceName
+        public string? ProvinceName
         {
             get { return provinceName; }
             set
@@ -118,7 +118,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
             }
         }
 
-        public string CountryID
+        public string? CountryID
         {
             get { return countryID; }
             set
@@ -131,7 +131,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
             }
         }
 
-        public string CountryCode
+        public string? CountryCode
         {
             get { return countryCode; }
             set
@@ -144,7 +144,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
             }
         }
 
-        public string CountryName
+        public string? CountryName
         {
             get { return countryName; }
             set
@@ -157,7 +157,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
             }
         }
 
-        public string Latitude
+        public string? Latitude
         {
             get { return latitude; }
             set
@@ -170,7 +170,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
             }
         }
 
-        public string Longitude
+        public string? Longitude
         {
             get { return longitude; }
             set
@@ -183,7 +183,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
             }
         }
 
-        public string Timezone
+        public string? Timezone
         {
             get { return timezone; }
             set
@@ -196,7 +196,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
             }
         }
 
-        public string Description
+        public string? Description
         {
             get { return description; }
             set

@@ -10,14 +10,14 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
     public class Country : INotifyPropertyChanged
     {
         private string id;
-        private string code;
+        private string? code;
         private string name;
         private bool isFlagState;
-        private string nationality;
-        private string phoneCode;
-        private string currencyID;
-        private string currencyCode;
-        private string description;
+        private string? nationality;
+        private string? phoneCode;
+        private string? currencyID;
+        private string? currencyCode;
+        private string? description;
         private string deleteIndexer;
 
         public event PropertyChangedEventHandler PropertyChanged;
@@ -35,7 +35,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
             }
         }
 
-        public string Code
+        public string? Code
         {
             get { return code; }
             set
@@ -74,7 +74,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
             }
         }
 
-        public string Nationality
+        public string? Nationality
         {
             get { return nationality; }
             set
@@ -87,7 +87,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
             }
         }
 
-        public string PhoneCode
+        public string? PhoneCode
         {
             get { return phoneCode; }
             set
@@ -100,7 +100,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
             }
         }
 
-        public string CurrencyID
+        public string? CurrencyID
         {
             get { return currencyID; }
             set
@@ -113,7 +113,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
             }
         }
 
-        public string CurrencyCode
+        public string? CurrencyCode
         {
             get { return currencyCode; }
             set
@@ -126,7 +126,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
             }
         }
 
-        public string Description
+        public string? Description
         {
             get { return description; }
             set

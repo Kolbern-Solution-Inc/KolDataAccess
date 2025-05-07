@@ -1,0 +1,58 @@
+C:\Users\Mahesh Jadhao\source\repos\KolDataAccess\obj\Debug\net8.0-ios\actool\_PartialAppManifest.items
+C:\Users\Mahesh Jadhao\source\repos\KolDataAccess\obj\Debug\net8.0-ios\actool\_BundleResourceWithLogicalName.items
+C:\Users\Mahesh Jadhao\source\repos\KolDataAccess\obj\Debug\net8.0-ios\actool\_ProcessedImageAssetsPath.items
+C:\Users\Mahesh Jadhao\source\repos\KolDataAccess\obj\Debug\net8.0-ios\coremlc\_PartialAppManifest.items
+C:\Users\Mahesh Jadhao\source\repos\KolDataAccess\obj\Debug\net8.0-ios\coremlc\_BundleResourceWithLogicalName.items
+C:\Users\Mahesh Jadhao\source\repos\KolDataAccess\obj\Debug\net8.0-ios\coremlc\_ProcessedCoreMLModelsPath.items
+C:\Users\Mahesh Jadhao\source\repos\KolDataAccess\obj\Debug\net8.0-ios\_ProcessedBundleResourcesPath.items
+C:\Users\Mahesh Jadhao\source\repos\KolDataAccess\obj\Debug\net8.0-ios\_ProcessedContentPath.items
+C:\Users\Mahesh Jadhao\source\repos\KolDataAccess\obj\Debug\net8.0-ios\KolDataAccess.csproj.AssemblyReference.cache
+C:\Users\Mahesh Jadhao\source\repos\KolDataAccess\obj\Debug\net8.0-ios\KolDataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mahesh Jadhao\source\repos\KolDataAccess\obj\Debug\net8.0-ios\KolDataAccess.AssemblyInfoInputs.cache
+C:\Users\Mahesh Jadhao\source\repos\KolDataAccess\obj\Debug\net8.0-ios\KolDataAccess.AssemblyInfo.cs
+C:\Users\Mahesh Jadhao\source\repos\KolDataAccess\obj\Debug\net8.0-ios\KolDataAccess.csproj.CoreCompileInputs.cache
+C:\Users\Mahesh Jadhao\source\repos\KolDataAccess\bin\Debug\net8.0-ios\KolDataAccess.dll
+C:\Users\Mahesh Jadhao\source\repos\KolDataAccess\bin\Debug\net8.0-ios\KolDataAccess.pdb
+C:\Users\Mahesh Jadhao\source\repos\KolDataAccess\obj\Debug\net8.0-ios\KolDataAccess.dll
+C:\Users\Mahesh Jadhao\source\repos\KolDataAccess\obj\Debug\net8.0-ios\refint\KolDataAccess.dll
+C:\Users\Mahesh Jadhao\source\repos\KolDataAccess\obj\Debug\net8.0-ios\KolDataAccess.pdb
+C:\Users\Mahesh Jadhao\source\repos\KolDataAccess\obj\Debug\net8.0-ios\ref\KolDataAccess.dll
+D:\repos\KolDataAccess\bin\Debug\net8.0-ios\KolDataAccess.dll
+D:\repos\KolDataAccess\bin\Debug\net8.0-ios\KolDataAccess.pdb
+D:\repos\KolDataAccess\obj\Debug\net8.0-ios\actool\_PartialAppManifest.items
+D:\repos\KolDataAccess\obj\Debug\net8.0-ios\actool\_BundleResourceWithLogicalName.items
+D:\repos\KolDataAccess\obj\Debug\net8.0-ios\actool\_ProcessedImageAssetsPath.items
+D:\repos\KolDataAccess\obj\Debug\net8.0-ios\coremlc\_PartialAppManifest.items
+D:\repos\KolDataAccess\obj\Debug\net8.0-ios\coremlc\_BundleResourceWithLogicalName.items
+D:\repos\KolDataAccess\obj\Debug\net8.0-ios\coremlc\_ProcessedCoreMLModelsPath.items
+D:\repos\KolDataAccess\obj\Debug\net8.0-ios\_ProcessedBundleResourcesPath.items
+D:\repos\KolDataAccess\obj\Debug\net8.0-ios\_ProcessedContentPath.items
+D:\repos\KolDataAccess\obj\Debug\net8.0-ios\KolDataAccess.csproj.AssemblyReference.cache
+D:\repos\KolDataAccess\obj\Debug\net8.0-ios\KolDataAccess.GeneratedMSBuildEditorConfig.editorconfig
+D:\repos\KolDataAccess\obj\Debug\net8.0-ios\KolDataAccess.AssemblyInfoInputs.cache
+D:\repos\KolDataAccess\obj\Debug\net8.0-ios\KolDataAccess.AssemblyInfo.cs
+D:\repos\KolDataAccess\obj\Debug\net8.0-ios\KolDataAccess.csproj.CoreCompileInputs.cache
+D:\repos\KolDataAccess\obj\Debug\net8.0-ios\KolDataAccess.dll
+D:\repos\KolDataAccess\obj\Debug\net8.0-ios\refint\KolDataAccess.dll
+D:\repos\KolDataAccess\obj\Debug\net8.0-ios\KolDataAccess.pdb
+D:\repos\KolDataAccess\obj\Debug\net8.0-ios\ref\KolDataAccess.dll
+D:\repos\KolDataAccess\obj\Debug\net8.0-ios\KolDataAccess.sourcelink.json
+D:\repo\KolDataAccess\bin\Debug\net8.0-ios\KolDataAccess.dll
+D:\repo\KolDataAccess\bin\Debug\net8.0-ios\KolDataAccess.pdb
+D:\repo\KolDataAccess\obj\Debug\net8.0-ios\actool\_PartialAppManifest.items
+D:\repo\KolDataAccess\obj\Debug\net8.0-ios\actool\_BundleResourceWithLogicalName.items
+D:\repo\KolDataAccess\obj\Debug\net8.0-ios\actool\_ProcessedImageAssetsPath.items
+D:\repo\KolDataAccess\obj\Debug\net8.0-ios\coremlc\_PartialAppManifest.items
+D:\repo\KolDataAccess\obj\Debug\net8.0-ios\coremlc\_BundleResourceWithLogicalName.items
+D:\repo\KolDataAccess\obj\Debug\net8.0-ios\coremlc\_ProcessedCoreMLModelsPath.items
+D:\repo\KolDataAccess\obj\Debug\net8.0-ios\_ProcessedBundleResourcesPath.items
+D:\repo\KolDataAccess\obj\Debug\net8.0-ios\_ProcessedContentPath.items
+D:\repo\KolDataAccess\obj\Debug\net8.0-ios\KolDataAccess.csproj.AssemblyReference.cache
+D:\repo\KolDataAccess\obj\Debug\net8.0-ios\KolDataAccess.GeneratedMSBuildEditorConfig.editorconfig
+D:\repo\KolDataAccess\obj\Debug\net8.0-ios\KolDataAccess.AssemblyInfoInputs.cache
+D:\repo\KolDataAccess\obj\Debug\net8.0-ios\KolDataAccess.AssemblyInfo.cs
+D:\repo\KolDataAccess\obj\Debug\net8.0-ios\KolDataAccess.csproj.CoreCompileInputs.cache
+D:\repo\KolDataAccess\obj\Debug\net8.0-ios\KolDataAccess.dll
+D:\repo\KolDataAccess\obj\Debug\net8.0-ios\refint\KolDataAccess.dll
+D:\repo\KolDataAccess\obj\Debug\net8.0-ios\KolDataAccess.pdb
+D:\repo\KolDataAccess\obj\Debug\net8.0-ios\ref\KolDataAccess.dll

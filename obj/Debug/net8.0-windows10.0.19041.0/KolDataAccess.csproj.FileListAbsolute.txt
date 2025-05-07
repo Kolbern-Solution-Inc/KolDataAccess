@@ -1,0 +1,37 @@
+C:\Users\Mahesh Jadhao\source\repos\KolDataAccess\obj\Debug\net8.0-windows10.0.19041.0\KolDataAccess.csproj.AssemblyReference.cache
+C:\Users\Mahesh Jadhao\source\repos\KolDataAccess\obj\Debug\net8.0-windows10.0.19041.0\KolDataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mahesh Jadhao\source\repos\KolDataAccess\obj\Debug\net8.0-windows10.0.19041.0\KolDataAccess.AssemblyInfoInputs.cache
+C:\Users\Mahesh Jadhao\source\repos\KolDataAccess\obj\Debug\net8.0-windows10.0.19041.0\KolDataAccess.AssemblyInfo.cs
+C:\Users\Mahesh Jadhao\source\repos\KolDataAccess\obj\Debug\net8.0-windows10.0.19041.0\KolDataAccess.csproj.CoreCompileInputs.cache
+C:\Users\Mahesh Jadhao\source\repos\KolDataAccess\bin\Debug\net8.0-windows10.0.19041.0\KolDataAccess.deps.json
+C:\Users\Mahesh Jadhao\source\repos\KolDataAccess\bin\Debug\net8.0-windows10.0.19041.0\KolDataAccess.dll
+C:\Users\Mahesh Jadhao\source\repos\KolDataAccess\bin\Debug\net8.0-windows10.0.19041.0\KolDataAccess.pdb
+C:\Users\Mahesh Jadhao\source\repos\KolDataAccess\obj\Debug\net8.0-windows10.0.19041.0\KolDataAccess.dll
+C:\Users\Mahesh Jadhao\source\repos\KolDataAccess\obj\Debug\net8.0-windows10.0.19041.0\refint\KolDataAccess.dll
+C:\Users\Mahesh Jadhao\source\repos\KolDataAccess\obj\Debug\net8.0-windows10.0.19041.0\KolDataAccess.pdb
+C:\Users\Mahesh Jadhao\source\repos\KolDataAccess\obj\Debug\net8.0-windows10.0.19041.0\ref\KolDataAccess.dll
+D:\repos\KolDataAccess\bin\Debug\net8.0-windows10.0.19041.0\KolDataAccess.deps.json
+D:\repos\KolDataAccess\bin\Debug\net8.0-windows10.0.19041.0\KolDataAccess.dll
+D:\repos\KolDataAccess\bin\Debug\net8.0-windows10.0.19041.0\KolDataAccess.pdb
+D:\repos\KolDataAccess\obj\Debug\net8.0-windows10.0.19041.0\KolDataAccess.csproj.AssemblyReference.cache
+D:\repos\KolDataAccess\obj\Debug\net8.0-windows10.0.19041.0\KolDataAccess.GeneratedMSBuildEditorConfig.editorconfig
+D:\repos\KolDataAccess\obj\Debug\net8.0-windows10.0.19041.0\KolDataAccess.AssemblyInfoInputs.cache
+D:\repos\KolDataAccess\obj\Debug\net8.0-windows10.0.19041.0\KolDataAccess.AssemblyInfo.cs
+D:\repos\KolDataAccess\obj\Debug\net8.0-windows10.0.19041.0\KolDataAccess.csproj.CoreCompileInputs.cache
+D:\repos\KolDataAccess\obj\Debug\net8.0-windows10.0.19041.0\KolDataAccess.dll
+D:\repos\KolDataAccess\obj\Debug\net8.0-windows10.0.19041.0\refint\KolDataAccess.dll
+D:\repos\KolDataAccess\obj\Debug\net8.0-windows10.0.19041.0\KolDataAccess.pdb
+D:\repos\KolDataAccess\obj\Debug\net8.0-windows10.0.19041.0\ref\KolDataAccess.dll
+D:\repos\KolDataAccess\obj\Debug\net8.0-windows10.0.19041.0\KolDataAccess.sourcelink.json
+D:\repo\KolDataAccess\bin\Debug\net8.0-windows10.0.19041.0\KolDataAccess.deps.json
+D:\repo\KolDataAccess\bin\Debug\net8.0-windows10.0.19041.0\KolDataAccess.dll
+D:\repo\KolDataAccess\bin\Debug\net8.0-windows10.0.19041.0\KolDataAccess.pdb
+D:\repo\KolDataAccess\obj\Debug\net8.0-windows10.0.19041.0\KolDataAccess.csproj.AssemblyReference.cache
+D:\repo\KolDataAccess\obj\Debug\net8.0-windows10.0.19041.0\KolDataAccess.GeneratedMSBuildEditorConfig.editorconfig
+D:\repo\KolDataAccess\obj\Debug\net8.0-windows10.0.19041.0\KolDataAccess.AssemblyInfoInputs.cache
+D:\repo\KolDataAccess\obj\Debug\net8.0-windows10.0.19041.0\KolDataAccess.AssemblyInfo.cs
+D:\repo\KolDataAccess\obj\Debug\net8.0-windows10.0.19041.0\KolDataAccess.csproj.CoreCompileInputs.cache
+D:\repo\KolDataAccess\obj\Debug\net8.0-windows10.0.19041.0\KolDataAccess.dll
+D:\repo\KolDataAccess\obj\Debug\net8.0-windows10.0.19041.0\refint\KolDataAccess.dll
+D:\repo\KolDataAccess\obj\Debug\net8.0-windows10.0.19041.0\KolDataAccess.pdb
+D:\repo\KolDataAccess\obj\Debug\net8.0-windows10.0.19041.0\ref\KolDataAccess.dll

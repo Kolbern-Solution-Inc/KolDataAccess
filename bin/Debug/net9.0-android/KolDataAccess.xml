@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>KolDataAccess</name>
+    </assembly>
+    <members>
+        <!-- Badly formed XML comment ignored for member "P:KolbernMLA.KolDataAccess.SystemAdmin.Company.MachineBrandIDs" -->
+        <member name="T:KolbernMLA.KolDataAccess.Resource">
+            <summary>
+            Android Resource Designer class.
+            Exposes the Android Resource designer assembly into the project Namespace.
+            </summary>
+        </member>
+    </members>
+</doc>
