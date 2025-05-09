@@ -10,6 +10,7 @@ namespace KolbernMLA.KolDataAccess.SystemData
 {
  public class IntervalType : INotifyPropertyChanged
     {
+        private string _iD;
         private string _code;
         private string? _name;
         private string _subjectOfMeasureID;
@@ -21,6 +22,11 @@ namespace KolbernMLA.KolDataAccess.SystemData
 
         public event PropertyChangedEventHandler PropertyChanged;
 
+        public string ID
+        {
+            get => _iD;
+            set => SetProperty(ref _iD, value);
+        }
         public string Code
         {
             get => _code;
