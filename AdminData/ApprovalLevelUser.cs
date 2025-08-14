@@ -36,7 +36,7 @@ namespace KolbernMLA.KolDataAccess.AdminData
         private string _monetaryLimitCurrencyId;
         private string _monetaryLimitCurrencyCode;
         private string _monetaryLimitCurrencyName;
-        private string _deleteIndexer;
+        private string _deleteIndexer = "00000000-0000-0000-0000-000000000000";
 
         public string ID
         {
