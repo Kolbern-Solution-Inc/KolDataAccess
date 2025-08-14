@@ -25,7 +25,7 @@ namespace KolbernMLA.KolDataAccess.AdminData
         private int _nodeType;
         private string _description;
         private int _excelLineNo;
-        private string _deleteIndexer;
+        private string _deleteIndexer = "00000000-0000-0000-0000-000000000000";
 
         public string ID
         {

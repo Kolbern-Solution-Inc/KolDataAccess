@@ -21,7 +21,7 @@ namespace KolbernMLA.KolDataAccess.SystemData
             private bool _forInsert;
             private bool _forUpdate;
             private bool _forDelete;
-            private string _deleteIndexer;
+            private string _deleteIndexer = "00000000-0000-0000-0000-000000000000";
 
             public string ID
             {

@@ -28,7 +28,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
         private string _filepathIn;
         private string _filepathOut;
         private string _description;
-        private string _deleteIndexer;
+        private string _deleteIndexer = "00000000-0000-0000-0000-000000000000";
 
         public event PropertyChangedEventHandler PropertyChanged;
 

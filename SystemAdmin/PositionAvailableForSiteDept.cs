@@ -24,7 +24,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
         private string deptName;
         private int noOfPositions;
         private int? positionNo;
-        private string deleteIndexer;
+        private string deleteIndexer = "00000000-0000-0000-0000-000000000000";
 
         public string ID
         {

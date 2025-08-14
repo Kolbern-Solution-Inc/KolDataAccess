@@ -30,7 +30,7 @@ namespace KolbernMLA.KolDataAccess.SystemData
         private string? _createdBy;
         private DateTime? _dateRevised;
         private string? _revisedBy;
-        private string _deleteIndexer;
+        private string _deleteIndexer = "00000000-0000-0000-0000-000000000000";
 
         public string ID
         {

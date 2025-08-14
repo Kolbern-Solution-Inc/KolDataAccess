@@ -37,7 +37,7 @@ namespace KolbernMLA.KolDataAccess.DocManager
         private string _objectTypeID;
         private string _description;
         private string _remark;
-        private string _deleteIndexer;
+        private string _deleteIndexer = "00000000-0000-0000-0000-000000000000";
 
         public event PropertyChangedEventHandler PropertyChanged;
 

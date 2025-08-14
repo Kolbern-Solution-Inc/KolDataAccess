@@ -24,7 +24,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
         private bool _isActive;
         private bool _isMngmtAlert;
         private string? _moduleCode;
-        private string _deleteIndexer;
+        private string _deleteIndexer = "00000000-0000-0000-0000-000000000000";
 
         [Required, MaxLength(50)]
         public string ID

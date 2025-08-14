@@ -17,7 +17,7 @@ namespace KolbernMLA.KolDataAccess.SystemData
         private string _statusID;
         private string? _statusCode;
         private int _positionNo;
-        private string _deleteIndexer;
+        private string _deleteIndexer = "00000000-0000-0000-0000-000000000000";
 
         public event PropertyChangedEventHandler PropertyChanged;
 

@@ -24,7 +24,7 @@ namespace KolbernMLA.KolDataAccess.AdminData
         private string suggestedByLastName;
         private string description;
         private string comment;
-        private string deleteIndexer;
+        private string deleteIndexer = "00000000-0000-0000-0000-000000000000";
 
         public string ID
         {

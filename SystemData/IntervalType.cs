@@ -18,7 +18,7 @@ namespace KolbernMLA.KolDataAccess.SystemData
         private string _baseUnitCode;
         private string? _baseUnitName;
         private decimal _multiplicationFactor;
-        private string _deleteIndexer;
+        private string _deleteIndexer = "00000000-0000-0000-0000-000000000000";
 
         public event PropertyChangedEventHandler PropertyChanged;
 

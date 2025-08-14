@@ -37,7 +37,7 @@ namespace KolbernMLA.KolDataAccess.AdminData
         private string _statusCode;
         private string? _statusName;
         private string? _revisionDescription;
-        private string _deleteIndexer;
+        private string _deleteIndexer = "00000000-0000-0000-0000-000000000000";
 
         public event PropertyChangedEventHandler PropertyChanged;
 

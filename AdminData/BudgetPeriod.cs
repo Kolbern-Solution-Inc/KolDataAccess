@@ -20,7 +20,7 @@ namespace KolbernMLA.KolDataAccess.AdminData
             private DateTime _fromDate;
             private DateTime _toDate;
             private string _periodDescription;
-            private string _deleteIndexer;
+            private string _deleteIndexer = "00000000-0000-0000-0000-000000000000";
 
             public string ID
             {

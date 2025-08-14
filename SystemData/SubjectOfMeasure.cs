@@ -13,7 +13,7 @@ namespace KolbernMLA.KolDataAccess.SystemData
         private string id;
         private string code;
         private string name;
-        private string deleteIndexer;
+        private string deleteIndexer ="00000000-0000-0000-0000-000000000000";
 
         public event PropertyChangedEventHandler PropertyChanged;
 

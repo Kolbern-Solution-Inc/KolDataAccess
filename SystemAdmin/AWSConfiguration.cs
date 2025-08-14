@@ -16,7 +16,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
         private string _awsSecretKeyID;
         private string _awsRegion;
         private string _awsBucketName;
-        private string _deleteIndexer;
+        private string _deleteIndexer = "00000000-0000-0000-0000-000000000000";
 
         public string ID
         {

@@ -14,7 +14,7 @@ namespace KolbernMLA.KolDataAccess.AdminData
             private string _id;
             private string _name;
             private string _tooltip;
-            private string _deleteIndexer;
+            private string _deleteIndexer = "00000000-0000-0000-0000-000000000000";
 
             public string ID
             {

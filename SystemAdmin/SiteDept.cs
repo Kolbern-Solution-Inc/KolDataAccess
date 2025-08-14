@@ -22,7 +22,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
         private string siteSubTypeID;
         private string siteSubTypeCode;
         private string siteSubTypeName;
-        private string deleteIndexer;
+        private string deleteIndexer = "00000000-0000-0000-0000-000000000000";
 
         public string ID
         {

@@ -46,7 +46,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
             private bool _isAdhocPurchasing;
             private bool _isCrewingAgent;
             private string? _fileStorageType;
-            private string _deleteIndexer;
+            private string _deleteIndexer = "00000000-0000-0000-0000-000000000000";
 
             public event PropertyChangedEventHandler PropertyChanged;
 

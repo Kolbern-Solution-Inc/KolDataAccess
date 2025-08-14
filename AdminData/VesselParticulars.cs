@@ -49,7 +49,7 @@ namespace KolbernMLA.KolDataAccess.AdminData
         private string _propellerPitchUnitName;
         private decimal? _propellerPitch;
         private int? _noOfME;
-        private bool _deleteIndexer;
+        private bool _deleteIndexer ;
 
         public string ID
         {

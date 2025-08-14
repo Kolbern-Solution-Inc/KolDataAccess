@@ -24,7 +24,7 @@ namespace KolbernMLA.KolDataAccess.SystemData
         private string objectTypeID;
         private string objectTypeCode;
         private string objectTypeName;
-        private string deleteIndexer;
+        private string deleteIndexer = "00000000-0000-0000-0000-000000000000";
 
         public string ID
         {

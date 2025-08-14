@@ -18,7 +18,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
         private string? currencyID;
         private string? currencyCode;
         private string? description;
-        private string deleteIndexer;
+        private string deleteIndexer = "00000000-0000-0000-0000-000000000000";
 
         public event PropertyChangedEventHandler PropertyChanged;
 

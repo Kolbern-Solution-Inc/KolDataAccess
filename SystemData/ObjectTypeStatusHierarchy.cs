@@ -24,7 +24,7 @@ namespace KolbernMLA.KolDataAccess.SystemData
             private string _childObjectTypeCode;
             private string _childStatusCode;
             private string _childStatusName;
-            private string _deleteIndexer;
+            private string _deleteIndexer = "00000000-0000-0000-0000-000000000000";
 
             public event PropertyChangedEventHandler PropertyChanged;
 

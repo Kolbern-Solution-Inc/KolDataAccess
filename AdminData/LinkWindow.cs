@@ -16,7 +16,7 @@ namespace KolbernMLA.KolDataAccess.AdminData
         private string _windowID;
         private string _windowCode;
         private string _windowName;
-        private string _deleteIndexer;
+        private string _deleteIndexer = "00000000-0000-0000-0000-000000000000";
 
         public string ID
         {

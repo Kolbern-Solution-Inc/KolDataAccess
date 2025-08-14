@@ -16,7 +16,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
         private string roleCode;
         private string accessUid;
         private string accessCode;
-        private Guid deleteIndexer;
+        private Guid deleteIndexer = Guid.Parse("00000000-0000-0000-0000-000000000000");
 
         public event PropertyChangedEventHandler PropertyChanged;
 

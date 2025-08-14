@@ -21,7 +21,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
         private string emailConfigDescription;
         private string emailTypeName;
         private string alertTypeCode;
-        private string deleteIndexer;
+        private string deleteIndexer = "00000000-0000-0000-0000-000000000000";
 
 
         [MaxLength(50)]

@@ -25,7 +25,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
         private string? siteGroupName;
         private bool isActive;
         private bool isSpotVessel;
-        private string deleteIndexer;
+        private string deleteIndexer = "00000000-0000-0000-0000-000000000000";
 
         public event PropertyChangedEventHandler PropertyChanged;
 

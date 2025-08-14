@@ -28,7 +28,7 @@ namespace KolbernMLA.KolDataAccess.DocManager
         private string _objectTypeID;
         private bool _isDescMore;
         private string _description;
-        private string _deleteIndexer;
+        private string _deleteIndexer = "00000000-0000-0000-0000-000000000000";
         private string _audit1;
 
         public string ID

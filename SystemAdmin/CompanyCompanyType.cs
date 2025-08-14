@@ -15,7 +15,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
         private string companyCode;
         private string companyTypeId;
         private string companyTypeCode;
-        private string deleteIndexer;
+        private string deleteIndexer = "00000000-0000-0000-0000-000000000000";
 
         public string ID
         {

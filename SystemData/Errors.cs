@@ -19,7 +19,7 @@ namespace KolbernMLA.KolDataAccess.SystemData
             private int? _stErrorNumber;
             private string? _stErrorMsg;
             private string? _dateCreated;
-            private string _deleteIndexer;
+            private string _deleteIndexer = "00000000-0000-0000-0000-000000000000";
 
             public string ID
             {

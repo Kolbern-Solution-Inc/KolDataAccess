@@ -17,7 +17,7 @@ namespace KolbernMLA.KolDataAccess.AdminData
             private string _siteID;
             private string _siteCode;
             private string _siteName;
-            private string _deleteIndexer;
+            private string _deleteIndexer = "00000000-0000-0000-0000-000000000000";
 
             public string ID
             {

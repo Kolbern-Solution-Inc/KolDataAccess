@@ -25,7 +25,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
             private bool isNotificationDescMore;
             private string notificationDescription;
             private string description;
-            private string deleteIndexer;
+            private string deleteIndexer = "00000000-0000-0000-0000-000000000000";
 
             public string ID
             {

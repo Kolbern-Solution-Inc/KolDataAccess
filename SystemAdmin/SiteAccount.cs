@@ -19,7 +19,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
         private string _siteName;
         private string _accountCode;
         private string _accountName;
-        private string _deleteIndexer;
+        private string _deleteIndexer = "00000000-0000-0000-0000-000000000000";
 
         public event PropertyChangedEventHandler PropertyChanged;
 

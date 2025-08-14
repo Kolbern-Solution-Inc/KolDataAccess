@@ -14,7 +14,7 @@ namespace KolbernMLA.KolDataAccess.AdminData
             private string _machineryGroupCode;
             private string _locationID;
             private string _locationName;
-            private string _deleteIndexer;
+            private string _deleteIndexer = "00000000-0000-0000-0000-000000000000";
 
             public string ID
             {

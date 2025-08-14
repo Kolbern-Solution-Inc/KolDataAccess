@@ -31,7 +31,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
         private bool _isRemoteServer;
         private bool _isApplicationDB;
         private string _description;
-        private string _deleteIndexer;
+        private string _deleteIndexer = "00000000-0000-0000-0000-000000000000";
 
         public string ID
         {

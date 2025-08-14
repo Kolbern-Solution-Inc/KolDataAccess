@@ -18,7 +18,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
         private string reportName;
         private string accessRightCode;
         private string accessRightName;
-        private string deleteIndexer;
+        private string deleteIndexer = "00000000-0000-0000-0000-000000000000";
 
         public string ID
         {

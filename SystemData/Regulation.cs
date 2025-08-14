@@ -15,7 +15,7 @@ namespace KolbernMLA.KolDataAccess.SystemData
         private string _regulationSubCategoryID;
         private int _positionNo;
         private string _description;
-        private string _deleteIndexer;
+        private string _deleteIndexer = "00000000-0000-0000-0000-000000000000";
 
         public string ID
         {

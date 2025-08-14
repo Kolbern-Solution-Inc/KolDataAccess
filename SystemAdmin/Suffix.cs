@@ -15,7 +15,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
         private int _positionNo;
         private bool _isPrefix;
         private bool _isActive;
-        private string _deleteIndexer;
+        private string _deleteIndexer = "00000000-0000-0000-0000-000000000000";;
 
         public string ID
         {

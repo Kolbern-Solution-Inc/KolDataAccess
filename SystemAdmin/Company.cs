@@ -68,6 +68,6 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
         public bool? AttachmentExists { get; set; }
         public string? Description { get; set; }
       //  public int? ExcelLineNo { get; set; }
-        public string DeleteIndexer { get; set; }
+        public string DeleteIndexer { get; set; } = "00000000-0000-0000-0000-000000000000";
     }
 }

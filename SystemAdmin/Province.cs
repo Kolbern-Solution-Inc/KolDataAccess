@@ -19,7 +19,7 @@ namespace KolbernMLA.KolDataAccess.SystemAdmin
         private string _countryCode;
         private string _countryName;
         private string _description;
-        private string _deleteIndexer;
+        private string _deleteIndexer = "00000000-0000-0000-0000-000000000000";
 
         public string ID
         {

@@ -19,7 +19,7 @@ namespace KolbernMLA.KolDataAccess.AdminData
         private bool _hasDescChanged;
         private bool _isDescMore;
         private string _description;
-        private string _deleteIndexer;
+        private string _deleteIndexer = "00000000-0000-0000-0000-000000000000";
 
         public string ID
         {
